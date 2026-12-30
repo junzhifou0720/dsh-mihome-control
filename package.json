@@ -1,0 +1,52 @@
+{
+  "name": "dsh-mihome-control",
+  "version": "0.1.1",
+  "type": "module",
+  "description": "米家（MiHome）普通设备控制插件：扫码登录小米账号，经米家云控制灯、空调、窗帘、开关、传感器与场景。",
+  "license": "GPL-3.0-only",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "src/",
+    "bin/",
+    "locale/",
+    "docs/",
+    "tests/",
+    "icon.svg",
+    "README.md",
+    "THIRD-PARTY-NOTICES.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  },
+  "homepage": "https://github.com/junzhifou0720/dsh-mihome-control#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/junzhifou0720/dsh-mihome-control.git"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1",
+    "node": ">=22.19"
+  },
+  "icon": "icon.svg"
+}

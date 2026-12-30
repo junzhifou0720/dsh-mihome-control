@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Mi Home device control",
+    "description": "Sign in by scanning a QR code under Settings → Mi Home devices, then let the model control ordinary devices such as lights, plugs, air conditioners, curtains and electric blankets through Xiaomi cloud, and run manual scenes. Sign-in is handled by the settings panel, not by the model; cameras and other special devices are excluded.",
+    "detail": "docs/DETAIL.md"
+  }
+}

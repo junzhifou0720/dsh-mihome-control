@@ -1,0 +1,10 @@
+node_modules/
+*.tgz
+*.log
+.env
+auth.json
+login-qr.png
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
